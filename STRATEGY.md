@@ -4,7 +4,7 @@ Judge criteria, in order: (1) touches the vibe a codebase gives off,
 (2) specificity — names something only that codebase would have, a habit,
 a file, a naming scheme, a comment left in 2021, (3) humor — earns a
 laugh from someone who has read that kind of code, (4) truth — someone
-who has worked in that codebase would nod, (5) freshness — sidestep the
+who has worked in that codebase would nod, (5) freshness — sidesteps the
 stock lines about spaghetti, legacy code and TODO comments.
 
 - On-subject first: the line is literally a smell-test of the codebase
